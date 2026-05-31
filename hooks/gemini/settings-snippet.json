@@ -1,0 +1,10 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {"hooks": [{"type": "command", "command": "bash <SKILL_DIR>/hooks/gemini/session_start.sh"}]}
+    ],
+    "AfterAgent": [
+      {"hooks": [{"type": "command", "command": "bash <SKILL_DIR>/hooks/gemini/after_agent.sh"}]}
+    ]
+  }
+}

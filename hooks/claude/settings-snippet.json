@@ -1,0 +1,10 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {"hooks": [{"type": "command", "command": "bash <SKILL_DIR>/hooks/claude/session_start.sh"}]}
+    ],
+    "Stop": [
+      {"hooks": [{"type": "command", "command": "bash <SKILL_DIR>/hooks/claude/stop.sh"}]}
+    ]
+  }
+}

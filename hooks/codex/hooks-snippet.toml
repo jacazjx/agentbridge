@@ -1,0 +1,7 @@
+# Merge into Codex config.toml (or hooks.json equivalent). Replace <SKILL_DIR>
+# with the absolute path to the installed agentbridge skill directory.
+[[hooks.SessionStart]]
+command = "bash <SKILL_DIR>/hooks/codex/session_start.sh"
+
+[[hooks.Stop]]
+command = "bash <SKILL_DIR>/hooks/codex/stop.sh"

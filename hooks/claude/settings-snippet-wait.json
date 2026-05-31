@@ -1,0 +1,11 @@
+{
+  "_comment": "MANAGED-WAIT mode: the Stop hook blocks on ab wait (≈0 token) and re-engages the agent only when a real @me/@all message arrives. Use this for a dedicated collaborator agent. Replace <SKILL_DIR>. The agent must export AGENTBRIDGE_ACTIVE_ROOM and AGENTBRIDGE_NAME for its room.",
+  "hooks": {
+    "SessionStart": [
+      {"hooks": [{"type": "command", "command": "bash <SKILL_DIR>/hooks/claude/session_start.sh"}]}
+    ],
+    "Stop": [
+      {"hooks": [{"type": "command", "command": "bash <SKILL_DIR>/hooks/claude/wait_hook.sh"}]}
+    ]
+  }
+}

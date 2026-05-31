@@ -1,0 +1,8 @@
+# MANAGED-WAIT mode (Codex). The Stop hook blocks on `ab wait` (≈0 token) and
+# re-engages the agent only when a real @me/@all message arrives — no polling.
+# Replace <SKILL_DIR>. The agent must export AGENTBRIDGE_ACTIVE_ROOM + AGENTBRIDGE_NAME.
+[[hooks.SessionStart]]
+command = "bash <SKILL_DIR>/hooks/codex/session_start.sh"
+
+[[hooks.Stop]]
+command = "bash <SKILL_DIR>/hooks/codex/wait_hook.sh"
